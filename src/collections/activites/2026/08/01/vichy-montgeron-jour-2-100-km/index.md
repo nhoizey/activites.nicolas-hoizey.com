@@ -18,7 +18,7 @@ Partis à 7h30 pour profiter de la fraîcheur matinale, nous alternons côtes et
 
 ![](photos/IMG_0694.jpeg){.center}
 
-Une petite pause café à Bresnay, au bout d’une 1h30, nous relance pour la suite. Notre objectif est de faire 70km avant la pause déjeuner.
+Une petite pause café à Bresnay, au bout d'une heure et demi, nous relance pour la suite. Notre objectif est de faire 70km avant la pause déjeuner.
 
 ![](photos/IMG_0711.jpeg){.center}
 

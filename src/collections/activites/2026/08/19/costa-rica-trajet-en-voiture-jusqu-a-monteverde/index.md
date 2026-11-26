@@ -16,6 +16,6 @@ Pour cela, nous empruntons une petite route souvent cabossée, clairement pas le
 
 ![](photos/2026-08-19_13h25m33s.jpg){.center}
 
-En montant prograssivement dans la montagne, nous apercevons pour la première fois l'océan Pacifique, avec des paysages grandioses.
+En montant progressivement dans la montagne, nous apercevons pour la première fois l'océan Pacifique, avec des paysages grandioses.
 
 ![](photos/2026-08-19_14h47m26s.jpg){.center}
